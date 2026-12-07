@@ -1,0 +1,74 @@
+{
+  "source": "kicktipp",
+  "competition": "tippspiel",
+  "season": "2026-27",
+  "tippsaison_id": "5500429",
+  "matchday": 12,
+  "source_url": "https://www.kicktipp.de/tasmania-hackentrick/tippuebersicht?tippsaisonId=5500429&spieltagIndex=12",
+  "retrieved_at": "2026-12-07T10:00:17.107892+01:00",
+  "results": [
+    {
+      "rank": 1,
+      "name": "Jan",
+      "kicktipp_name": "AllezEffzeh",
+      "raw_points": 17,
+      "ts_points": 10
+    },
+    {
+      "rank": 2,
+      "name": "Simon",
+      "kicktipp_name": "Simon",
+      "raw_points": 15,
+      "ts_points": 8
+    },
+    {
+      "rank": 3,
+      "name": "Daniel",
+      "kicktipp_name": "Daniel",
+      "raw_points": 14,
+      "ts_points": 7
+    },
+    {
+      "rank": 3,
+      "name": "Tim",
+      "kicktipp_name": "Tim",
+      "raw_points": 14,
+      "ts_points": 7
+    },
+    {
+      "rank": 3,
+      "name": "Marcus",
+      "kicktipp_name": "Marcus",
+      "raw_points": 14,
+      "ts_points": 7
+    },
+    {
+      "rank": 6,
+      "name": "Kai",
+      "kicktipp_name": "KAIANO",
+      "raw_points": 13,
+      "ts_points": 4
+    },
+    {
+      "rank": 7,
+      "name": "Björn",
+      "kicktipp_name": "Björn",
+      "raw_points": 12,
+      "ts_points": 3
+    },
+    {
+      "rank": 8,
+      "name": "Marius",
+      "kicktipp_name": "Luitpold",
+      "raw_points": 11,
+      "ts_points": 2
+    },
+    {
+      "rank": 8,
+      "name": "Alex",
+      "kicktipp_name": "Alex",
+      "raw_points": 11,
+      "ts_points": 2
+    }
+  ]
+}
